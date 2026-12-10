@@ -1,0 +1,8 @@
+{
+  "name": "Archive Animation",
+  "description": "Dessins animés du domaine public via Internet Archive",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/princelevrai7-beep/CloudStreamArchive/builds/plugins.json"
+  ]
+}
