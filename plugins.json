@@ -1,0 +1,24 @@
+[
+    {
+        "iconUrl": "https://archive.org/images/glogo.png",
+        "fileHash": "sha256-b195eeb2d7ebf69eeceb0b62eb5b73c99ff9f86a89d0c53302d6f443ca840d3e",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/princelevrai7-beep/CloudStreamArchive",
+        "fileSize": 20302,
+        "status": 1,
+        "language": "fr",
+        "authors": [
+            "toi"
+        ],
+        "tvTypes": [
+            "Cartoon",
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "ArchiveAnimation",
+        "description": "Dessins anim\u00e9s du domaine public via Internet Archive (archive.org)",
+        "url": "https://raw.githubusercontent.com/princelevrai7-beep/CloudStreamArchive/builds/ArchiveAnimation.cs3",
+        "name": "ArchiveAnimation"
+    }
+]
